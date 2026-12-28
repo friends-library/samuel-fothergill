@@ -11,7 +11,7 @@ and the duty of individuals.
 He is much more altered than I could suppose.
 Unless he gets better, his public service will be much lessened.
 He has a hollow cough, hoarse, and appears very feeble.`"
--- (John Gurney, fifth month 24th, 1768.
+-- (John Gurney, fifth month 24th, 1768.)
 
 [.embedded-content-document.letter]
 --
@@ -213,7 +213,7 @@ Dr. Russel is no more;^
 footnote:[Author of the History of Aleppo, and an intimate friend of Dr. Fothergill,
 who wrote a sketch of his life,
 distinguished for the elegance of its language and the justness of its sentiments.]
-and on seventhday last, I was sent for, in great hurry, to Clapham,
+and on seventh-day last, I was sent for, in great hurry, to Clapham,
 to see our friend C. H., who, from being quite well,
 was suddenly seized with a stroke of the palsy on his expressive faculty.
 He knows everybody, has the power of sense and motion,
@@ -728,7 +728,7 @@ John Fothergill.
 --
 
 [.letter-heading]
-Samuel Fothergill to John Coakley Lettson, on his Marriage with Ann Miers.
+Samuel Fothergill to John Coakley Lettsom, on his Marriage with Ann Miers.
 
 [.signed-section-context-open]
 Eighth month, 1770.
@@ -849,7 +849,7 @@ were most of them boarded out in the houses of Friends in the neighbourhood.
 The schoolhouse was contiguous to the meetinghouse, and continued,
 with some short intervals, to be used for the same purpose, down to the year 1828.
 This school,
-under the able government of Gilbert Thompson and has hither enjoyed a high reputation;
+under the able government of Gilbert Thompson and his father, enjoyed a high reputation;
 and it is recorded,
 that during the forty years that the son "`presided in this happy place,
 one death only had occurred amongst the scholars.
@@ -864,7 +864,7 @@ In after life he thus mentions the circumstance; "`I went to Settle, a fatherles
 I rode alone from the house of my guardian, Samuel Fothergill, at Warrington.
 When we parted, he addressed me thus: '`Please thy master; and if thou turnest out well,
 I will recommend thee to my brother, the doctor; and never forget,
-that to be good is to be happy.`'
+that to be good is to be happy.`'`"
 
 On completing his apprenticeship, he went to London, and thence to the island of Tortola,
 where he practiced as a physician.
@@ -967,7 +967,7 @@ and with whom we must be co-workers,
 and take up the cross to those inclinations which lead to evil.
 May all within thee be excited to look up to Him, to beseech his protection,
 to walk in watchful care and diligence the residue of thy uncertain continuance here.
-This will certainly become thy duty, and present an eternal interest;
+This will certainly become thy duty, and present and eternal interest;
 and although it may expose thee to the disregard, perhaps derision,
 of some who glory in their shame, yet the Divine peace,
 the pure and pleasing evidence of well done, will make abundant amends.
@@ -1326,7 +1326,7 @@ Richard Shackleton to his Father, Abraham Shackleton.
 [.signed-section-context-open]
 Fourth month 30th, 1771.
 
-"`I would give thee a further detail of our meeting, if I could remember it; but,
+I would give thee a further detail of our meeting, if I could remember it; but,
 as one billow succeeds another,
 so one exercising opportunity follows so closely upon another,
 in my deep wadings and weary steppings along,
@@ -1754,7 +1754,8 @@ with great patience and sweetness of spirit; and when near the close, she said,
 "`I shall die in peace with all, feeling inexpressible love to every one:`" and again,
 "`Now, Lord, let me depart in peace, for mine eyes have seen thy salvation.`"
 In this heavenly state of mind she quietly departed this life, on the 3rd of first month,
-1828, at the age of eighty.]on the Death of her Brother.
+1828, at the age of eighty.]
+on the Death of her Brother.
 
 [.signed-section-context-open]
 1772.
@@ -2221,7 +2222,7 @@ In the testimony given by his friends concerning him, it is said,
 "`His ministry at times went forth as a flame,
 often piercing into the inmost recesses of darkness and obduracy;
 yet descended like dew upon the tender plants of our heavenly Father`'s planting;
-with these he travelled in deep sympathy of spirit&hellip; His
+with these he travailed in deep sympathy of spirit&hellip; His
 gospel labours being free from all affectation,
 he, in this respect, commanded reverence; being in doctrine clear, sound, elegant,
 and pathetic,

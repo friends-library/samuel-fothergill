@@ -625,7 +625,7 @@ Samuel Fothergill to Mary Pemberton.
 Opechan, Twelfth month 4th, 1754.
 
 In expectation of your dear husband`'s being set out to meet me, I address this to you,
-to let you know where I now am I have, with a reverently bowed spirit,
+to let you know where I now am. &hellip; I have, with a reverently bowed spirit,
 to inform you I am well every way.
 My health is maintained beyond my hopes; and what is more,
 and a deeper cause of gratitude and inward worship to the Most High,
@@ -735,7 +735,7 @@ Samuel Fothergill.
 Samuel Fothergill to his Brother and Sister.
 
 [.signed-section-context-open]
-Curies, upon James`' River, Virginia, Twelfth month 13th, 1754.
+Curles, upon James`' River, Virginia, Twelfth month 13th, 1754.
 
 I have, through the continued favor of the never-failing Fountain of all good,
 to inform you, my health is preserved to my admiration.
@@ -1220,7 +1220,7 @@ Through the continued protection of the God of all strength and sure mercy,
 I have to inform you of my safe return in good health, to this place, where I am arrived,
 after a journey of three thousand miles, in about twenty-four weeks,
 in which I passed through the remote mountainous parts of this province and Virginia,
-and came down and travelled through that province.
+and came down and travelled through that province,
 North and South Carolina, and to Georgia.
 
 When we left Charleston we had near four hundred and
@@ -1235,7 +1235,7 @@ patient acquiescence with my lot,
 having renewed reason to believe I was where I ought to be.
 It is with a humble,
 thankful heart I review the difficulties and jeopardies which have attended,
-and through which gracious protection has sustained me; record it, my soul,
+and through which gracious protection has sustained me; record it, O my soul,
 in your annals, to be often perused to your humiliation.
 I returned through Virginia to the western shore of Maryland,
 and visited the meetings thereaway; which was made a time of renewed visitation to many,
@@ -1508,7 +1508,7 @@ although it is very hard and close work which falls to my portion,
 yet I endeavor after quiet contentment in my lot,
 and all my desires centre in this point, that His heavenly presence,
 who is my light and my strength, may accompany, and then all will be right and well;
-and I may acknowledge, with reverence.
+and I may acknowledge, with reverence,
 His hand has wonderfully supplied and opened in all wisdom and counsel,
 to the help of the faithful, and the rousing up of the careless and forgetful,
 and staying my mind upon Him who is the companion and help of his own afflicted seed.
@@ -1628,7 +1628,7 @@ He was well skilled in Mathematics and in Natural Philosophy.
 He wrote several treatises in Latin, one of which was translated by Dr. Fothergill.
 To the people of Pennsylvania he made a munificent bequest of a most
 valuable library which he had been fifty years in collecting;
-it has since been called.
+it has since been called,
 The Loganian Library.]
 to Susanna Fothergill.
 
@@ -1826,7 +1826,7 @@ and the struggle between the two opposite powers, and have sympathized with and 
 when you have been bruised and hurt by the prevalence of that
 which stands as an armed man in your way to rest.
 I am sensible of your secret bemoaning at times, when loss has been sustained,
-and the renewal of holy reaches for I by help and recovery;
+and the renewal of holy reaches for your help and recovery;
 I earnestly wish for you as well as for myself,
 the thorough subjection of all within us to that abasing, humbling hand,
 who prepares instruments for his service from the dust of Zion,
@@ -1900,7 +1900,7 @@ On the 18th instant I left Newport, and had meetings at Accoaxet, Accushanet, Ro
 Newtown, and two very large meetings at Aponyganset; two days we were upon the waters,
 coming here, where we arrived well.
 I was more sick in coming these twenty-five leagues,
-than one thousand one hundred from the Land`'s end of England to the Capes of Delaware,
+than one thousand one hundred from the Land`'s end of England to the Capes of Delaware.
 The yearly meeting, begun here yesterday, was large, but a hard, shut up meeting,
 as most I have been at in America.
 
@@ -2198,7 +2198,7 @@ without a few lines of brotherly advice and counsel.
 
 First, and principally, to those more immediately active in the government of the church,
 and the management of truth`'s affairs: let a suitable search be made,
-in and by what spirit you are conducted in all your services, in the, meekness of wisdom,
+in and by what spirit you are conducted in all your services, in the meekness of wisdom,
 that loves and seeks the establishment one of another in the unchangeable truth,
 the ground and rule of all your motions and advances,
 that you may act for God in your day, and be happy with him at last.
@@ -2378,7 +2378,7 @@ Samuel Fothergill to His Brother and Sister.
 Boston, Eighth month 1st, 1755.
 
 Since my last I have pursued my journey eighty miles eastward of this city,
-and was about to go down to Casio Bay,
+and was about to go down to Casco Bay,
 to see two small meetings of Friends who have gone and settled there,
 about seventy miles distant from any other meetings in the province,
 but unexpectedly found a stop in my mind,
@@ -3055,7 +3055,7 @@ how to trust the sacred fountain for fresh supplies, improve those already admin
 and abide empty until the appointed time for replenishing come.
 
 I received soon after I arrived here, a command and promise from my Lord and Master,
-that I should make him atone my confidant,
+that I should make him alone my confidant,
 and if he should communicate some pearls for my own use and treasure,
 not to spread them to public view, but return them into his treasury undiminished.
 And likewise, that in all my distressing, pinching hours,
@@ -3082,11 +3082,11 @@ That God is good to the upright, sincere heart, and will not forsake them,
 let their attainments be more or less splendid, or their stations what they may;
 he will protect in summer`'s heat and winter`'s storms,
 and though they may walk upon the waves, or be ready to sink in them,
-if the petition be in good earnest.
-Help, Lord, or I sink,
+if the petition be in good earnest,
+"`Help, Lord, or I sink,`"
 and a right disposition remain to lay hold of the outstretched hand, he will,
-of his great mercy, renew as of old the expressions.
-It is I, be not afraid.
+of his great mercy, renew as of old the expressions,
+"`It is I, be not afraid.`"
 My heart and pen have outrun my expectation in thus expressing my feelings,
 but it is to those to whom I am allied by a connection nearer and stronger than nature,
 who may perhaps read it with those emotions of friendship and
@@ -3470,7 +3470,7 @@ everlasting love and life may fill your treasury,
 and an increase of zeal and love towards the family may be known, wherein,
 I am persuaded, the weight and burden of its welfare would be more felt,
 and a concern to show yourselves on the Lord`'s side, in heavenly conduct,
-and in a steady care for the cleansing of the camp, lamentably;
+and in a steady care for the cleansing of the camp, lamentably
 defiled by the spirit of the world in your island.
 And although a sense of your own weakness,
 and the difficulty of the labor may at times distressingly prevail,
@@ -3507,7 +3507,7 @@ Assure yourselves of a large share of true
 regard with your affectionate friend and kinsman,
 
 [.signed-section-signature]
-Samuel Fothergill,
+Samuel Fothergill.
 
 --
 
@@ -3629,8 +3629,8 @@ when some of his choicest blessings are handed out, under the form of adversity.
 He knows our frame; past, present, and to come are one in his view,
 and his wisdom directs their several contingencies to our profit.
 Afflictions, when they arise from real, allowable causes, are at times made useful,
-in renewing diligent labor after sacred relief; and truly profitable inquiries.
-Is there not a cause?
+in renewing diligent labor after sacred relief; and truly profitable inquiries,
+"`Is there not a cause?`"
 have often issued in such discoveries as could scarce have been expected,
 nor would have been received, in any other school.
 
@@ -3731,7 +3731,7 @@ with which my very soul is united,
 and that seems likely to detain me longer among them than otherwise I might be.
 
 The ingratitude of many to a merciful benefactor,
-their worldly mindedness and forgetfullness of the Lord God of their fathers,
+their worldly mindedness and forgetfulness of the Lord God of their fathers,
 is cause of awful alarm from him who justly
 challenges the love and obedience of all flesh,
 and will get himself a name in the earth, in mercy or judgment,
@@ -3803,7 +3803,7 @@ as Friends do everywhere else, seems to me most agreeable; as I wrote to you onc
 so shall leave it; and let you know I had a late letter from Edmund Peckover,
 giving an account of an extraordinary visitation from on high,
 extended to the people at Norwich.
-In two years time are come forth in public testimony to the number often,
+In two years`' time are come forth in public testimony to the number of ten,
 all well approved; among whom is E. G., from a state of mind far from agreeable,
 is reduced to the greatest humility, and as a weaned child,
 is in much self-abasement and abhorrence.
@@ -3823,7 +3823,7 @@ to those who truly love God, and labor for Zion`'s prosperity,
 and the enlargement of her borders.
 There is a tender visitation to many of the youth in this nation;
 and I believe the time that is approaching will shake, sift,
-and loosen the wordlings from their too eager pursuit
+and loosen the worldlings from their too eager pursuit
 and love of what will be found in a tottering condition;
 that they must either fasten close to the ancient foundation, or else fall; no,
 I hope many will be awakened to righteousness,
@@ -3992,7 +3992,7 @@ as an attempt to hedge out birds, or the deer.
 The neighborhoods of those forts have been, since their being erected,
 the scenes of the greatest barbarity; in contempt and mockery of the attempt,
 eleven people being destroyed a few days ago, within a mile of one of their forts.
-Fresh matter of contest has presented between the Assembly and the Governor,
+Fresh matter of contest has presented between the Assembly and the Governor.
 The recruiting officers having enlisted the servants of the inhabitants, they have,
 many of them, no means of following their several employments;
 a great number will be ruined, and a greater still exceedingly prejudiced:
@@ -4360,8 +4360,8 @@ and declare they have none on earth in comparison with the God of their fathers.
 I am already sensible of perils among false brethren,
 and am afraid they will be strengthened from your side of the water;
 some letters are already received, disapproving Friends`' conduct here,
-in a crisis in which there appeared to me an awful inquiry.
-Who is on my side, who?
+in a crisis in which there appeared to me an awful inquiry,
+"`Who is on my side, who?`"
 
 I intended to have written to dear brother, but am not allowed time;
 the present posture of affairs is not to be described in a short compass,
@@ -4522,7 +4522,7 @@ even to the third heaven; when a pang of slavish fear took me,
 and I had liked to have wished him there for good and all; that is,
 safe in his heavenly mansion; but I was stopped,
 and bid not to pray that he should be taken out of the world,
-but to breathe for his instruction while in it
+but to breathe for his instruction while in it,
 which I did with all the little ability I had.
 But when I had opportunity to observe his humble, watchful conduct,
 like one always walking in fear, my fear, before mentioned, was entirely removed.

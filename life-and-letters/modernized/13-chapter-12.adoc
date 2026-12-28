@@ -59,8 +59,8 @@ before her departure much confined at home:
 nevertheless,
 a large degree of that innocence and peace appeared to attend her to the last,
 which had been her companion in the more active part of her life; laying down her head,
-we doubt not, under the effects of that animating welcome sentence --"`Well done,
-you good and faithful servant, enter into the joy of your Lord.`"
+we doubt not, under the effects of that animating welcome sentence --'`Well done,
+you good and faithful servant, enter into the joy of your Lord.`'`"
 
 [.small-break]
 '''
@@ -93,8 +93,8 @@ I have been obliged to write many letters, which I am at present very unfit for,
 or for any thing else; but I will not spend all in unavailing complaints.
 I meet with many things to put me in mind how much I have lost,
 and I feel such a void in my enjoyments of this life,
-as reduces my wishes to a great mediocrity indeed.`"
-"`I have enough to do to command myself, when I recollect my brother, whose countenance,
+as reduces my wishes to a great mediocrity indeed. &hellip;
+I have enough to do to command myself, when I recollect my brother, whose countenance,
 counsel, and sympathy relieved every anxiety, gave taste to every enjoyment;
 but I will try to banish everything but a wish
 to follow him through the remains of this life,
@@ -178,16 +178,16 @@ completed a literal translation of the Holy Scriptures;
 and though certain idioms used by the translator
 have caused it to be less read and esteemed,
 it is considered a valuable work.
-Besides causing it to be printed at his own expense.
+Besides causing it to be printed at his own expense,
 Dr. Fothergill, it is said,
-presented A. Purver with one thousand pounds for his performance.
+presented A. Purver with one thousand pounds for his performance.^
+footnote:[The work was published in two vols., folio, 1764.
+Anthony Purver died at Alton, in Hampshire, in 1777, aged seventy.]
 
 Many are the instances related, and many more there were, never recorded,
 of the large pecuniary bounty, which,
 in addition to the assistance gratuitously afforded by his medical skill,
-he distributed to cases of distress with which his profession made him acquainted.^
-footnote:[The work was published in two vols., folio, 1764.
-Anthony Purver died at Alton, in Hampshire, in 1777, aged seventy.]
+he distributed to cases of distress with which his profession made him acquainted.
 
 While he was thus actively engaged in his profession, in the promotion of science,
 and in benevolent pursuits,
@@ -215,7 +215,7 @@ But being desirous to acquit myself to the best of my ability,
 I could not avoid considering, with much and deliberate attention,
 the proposal made to the meeting, both in respect to the manner of it,
 the nature of the service, and its object; all of which claim my hearty concurrence.
-That it arose from the simple movings of Truth, I am fully, persuaded;
+That it arose from the simple movings of Truth, I am fully persuaded;
 the prevalence of a holy influence over the minds of many, when it was delivered,
 was generally felt and acknowledged.
 The nature of the service is, to render us helpful one to another,
@@ -434,7 +434,7 @@ in which his sagacity has included almost every subject
 connected with the establishment of the school,
 even to very minute details.
 
-For a series of years, indeed for the greater part of his life.
+For a series of years, indeed for the greater part of his life,
 Dr. Fothergill had enjoyed good health,
 and time seemed but slowly to diminish the vigor of his body,
 or weaken the exertions of his mind; but it was evident,
@@ -450,7 +450,7 @@ He described, with wonderful serenity of mind, his acute misery,
 expressing a pious and Christian resignation, and adding,
 '`that if he had left any thing undone which he wished to have done,
 it was perfecting the plan of Ackworth School; and likewise,
-the complete arrangement of the rules of our religious Society.`'^
+the complete arrangement of the rules of our religious Society.`'`"^
 footnote:[This work, although not completed until 1782,
 had occupied the attention of the Meeting for Sufferings, of which Dr. Fothergill
 was an active member for a considerable time previously.]
@@ -575,7 +575,7 @@ Much more might have been said respecting Dr. Fothergill,
 but accounts of his life have been already frequently printed.
 Soon after his decease, his relatives,
 Dr. W. Hird, and Dr. G. Thompson, each wrote sketches of his character,
-or tributes to his memory; his friend.
+or tributes to his memory; his friend,
 Dr. Lettsom, also collected his
 works, and published them, with a full account of his life;
 this passed through at least four editions,
